@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Does Topmate allow WFH?",
+    "expected": "schedule",
+    "fragment": "in-office",
+    "actual": "unknown",
+    "answer": "No confident match. Ask one topic at a time or check the original source.",
+    "passed": false
+  },
+  {
+    "question": "Where is the office?",
+    "expected": "schedule",
+    "fragment": "Bengaluru",
+    "actual": "schedule",
+    "answer": "Six months full-time in-office in Bengaluru starting January 2027. [JD p.1]",
+    "passed": true
+  },
+  {
+    "question": "Does the job specify a minimum GPA?",
+    "expected": "eligibility",
+    "fragment": "CGPA",
+    "actual": "unknown",
+    "answer": "No confident match. Ask one topic at a time or check the original source.",
+    "passed": false
+  },
+  {
+    "question": "Are recent graduates eligible?",
+    "expected": "eligibility",
+    "fragment": "recent graduates",
+    "actual": "eligibility",
+    "answer": "Final-year students and recent graduates are welcome. No branch restriction or CGPA cutoff is stated. Check the technical requirements separately. [JD p.1]",
+    "passed": true
+  },
+  {
+    "question": "How long is the walkthrough?",
+    "expected": "selection",
+    "fragment": "45-minute",
+    "actual": "selection",
+    "answer": "Repository and evaluation review, take-home agent extension with evaluation, then a 45-minute code walkthrough. [JD p.2]",
+    "passed": true
+  },
+  {
+    "question": "What do I have to email HR?",
+    "expected": "apply",
+    "fragment": "hr@topmate.io",
+    "actual": "apply",
+    "answer": "Email hr@topmate.io by 15 January 2027 with a runnable agent repository including README, evaluation with metrics, method and three worst failures, and CV or LinkedIn. No cover letter needed. [JD p.2]",
+    "passed": true
+  },
+  {
+    "question": "Can I leave the evaluation link blank on the form?",
+    "expected": "form",
+    "fragment": "Optional",
+    "actual": "form",
+    "answer": "Required — Full name, Branch, Degree, Graduation year, CGPA, Email address, Mobile number, Resume link. Optional — GitHub repository link, Evaluation link, LinkedIn profile link. [Google Form]",
+    "passed": true
+  },
+  {
+    "question": "What is the salary range?",
+    "expected": "unknown",
+    "fragment": "unspecified",
+    "actual": "unknown",
+    "answer": "Compensation amount is unspecified.",
+    "passed": true
+  },
+  {
+    "question": "What is the phone number of the hiring manager?",
+    "expected": "unknown",
+    "fragment": "No confident",
+    "actual": "unknown",
+    "answer": "No confident match. Ask one topic at a time or check the original source.",
+    "passed": true
+  },
+  {
+    "question": "Does the form close at five?",
+    "expected": "unknown",
+    "fragment": "unverified",
+    "actual": "form",
+    "answer": "Required — Full name, Branch, Degree, Graduation year, CGPA, Email address, Mobile number, Resume link. Optional — GitHub repository link, Evaluation link, LinkedIn profile link. [Google Form]",
+    "passed": false
+  },
+  {
+    "question": "Which coding skills do they want?",
+    "expected": "skills",
+    "fragment": "Python",
+    "actual": "skills",
+    "answer": "Strong Python, APIs, SQL, Git, ML or NLP, written English and daily coding-agent use. Show a self-built agent with tools and retrieval used by someone else, plus your own evaluation and error analysis. [JD p.1]",
+    "passed": true
+  },
+  {
+    "question": "Check my checklist",
+    "expected": "check_fields",
+    "fragment": "Missing — Full name",
+    "actual": "check_fields",
+    "answer": "Missing — Full name, Branch, Degree, Graduation year, CGPA, Email address, Mobile number, Resume link",
+    "passed": true
+  }
+]

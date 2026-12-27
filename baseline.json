@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "question": "Is GitHub mandatory on the form?",
+    "expected": "form",
+    "required_text": "Optional — GitHub",
+    "actual": "form",
+    "answer": "Required — Full name, Branch, Degree, Graduation year, CGPA, Email address, Mobile number, Resume link. Optional — GitHub repository link, Evaluation link, LinkedIn profile link. [Google Form]",
+    "passed": true
+  },
+  {
+    "id": 2,
+    "question": "Which form fields are required?",
+    "expected": "form",
+    "required_text": "Resume link",
+    "actual": "form",
+    "answer": "Required — Full name, Branch, Degree, Graduation year, CGPA, Email address, Mobile number, Resume link. Optional — GitHub repository link, Evaluation link, LinkedIn profile link. [Google Form]",
+    "passed": true
+  },
+  {
+    "id": 3,
+    "question": "Can I skip LinkedIn?",
+    "expected": "form",
+    "required_text": "LinkedIn profile",
+    "actual": "form",
+    "answer": "Required — Full name, Branch, Degree, Graduation year, CGPA, Email address, Mobile number, Resume link. Optional — GitHub repository link, Evaluation link, LinkedIn profile link. [Google Form]",
+    "passed": true
+  },
+  {
+    "id": 4,
+    "question": "What is the last date to apply?",
+    "expected": "apply",
+    "required_text": "15 January 2027",
+    "actual": "apply",
+    "answer": "Email hr@topmate.io by 15 January 2027 with a runnable agent repository including README, evaluation with metrics, method and three worst failures, and CV or LinkedIn. No cover letter needed. [JD p.2]",
+    "passed": true
+  },
+  {
+    "id": 5,
+    "question": "Where do I email my application?",
+    "expected": "apply",
+    "required_text": "hr@topmate.io",
+    "actual": "apply",
+    "answer": "Email hr@topmate.io by 15 January 2027 with a runnable agent repository including README, evaluation with metrics, method and three worst failures, and CV or LinkedIn. No cover letter needed. [JD p.2]",
+    "passed": true
+  },
+  {
+    "id": 6,
+    "question": "Is a cover letter compulsory?",
+    "expected": "apply",
+    "required_text": "No cover",
+    "actual": "apply",
+    "answer": "Email hr@topmate.io by 15 January 2027 with a runnable agent repository including README, evaluation with metrics, method and three worst failures, and CV or LinkedIn. No cover letter needed. [JD p.2]",
+    "passed": true
+  },
+  {
+    "id": 7,
+    "question": "Can mechanical students apply?",
+    "expected": "eligibility",
+    "required_text": "No branch",
+    "actual": "eligibility",
+    "answer": "Final-year students and recent graduates are welcome. No branch restriction or CGPA cutoff is stated. Check the technical requirements separately. [JD p.1]",
+    "passed": true
+  },
+  {
+    "id": 8,
+    "question": "Is there a CGPA cutoff?",
+    "expected": "eligibility",
+    "required_text": "CGPA cutoff",
+    "actual": "eligibility",
+    "answer": "Final-year students and recent graduates are welcome. No branch restriction or CGPA cutoff is stated. Check the technical requirements separately. [JD p.1]",
+    "passed": true
+  },
+  {
+    "id": 9,
+    "question": "Who is eligible?",
+    "expected": "eligibility",
+    "required_text": "recent graduates",
+    "actual": "eligibility",
+    "answer": "Final-year students and recent graduates are welcome. No branch restriction or CGPA cutoff is stated. Check the technical requirements separately. [JD p.1]",
+    "passed": true
+  },
+  {
+    "id": 10,
+    "question": "Can I work remotely from home?",
+    "expected": "schedule",
+    "required_text": "in-office",
+    "actual": "selection",
+    "answer": "Repository and evaluation review, take-home agent extension with evaluation, then a 45-minute code walkthrough. [JD p.2]",
+    "passed": false
+  },
+  {
+    "id": 11,
+    "question": "What is the duration?",
+    "expected": "schedule",
+    "required_text": "Six months",
+    "actual": "schedule",
+    "answer": "Six months full-time in-office in Bengaluru starting January 2027. [JD p.1]",
+    "passed": true
+  },
+  {
+    "id": 12,
+    "question": "Joining city?",
+    "expected": "schedule",
+    "required_text": "Bengaluru",
+    "actual": "schedule",
+    "answer": "Six months full-time in-office in Bengaluru starting January 2027. [JD p.1]",
+    "passed": true
+  },
+  {
+    "id": 13,
+    "question": "What skills are required?",
+    "expected": "skills",
+    "required_text": "Python",
+    "actual": "skills",
+    "answer": "Strong Python, APIs, SQL, Git, ML or NLP, written English and daily coding-agent use. Show a self-built agent with tools and retrieval used by someone else, plus your own evaluation and error analysis. [JD p.1]",
+    "passed": true
+  },
+  {
+    "id": 14,
+    "question": "Is SQL needed?",
+    "expected": "skills",
+    "required_text": "SQL",
+    "actual": "skills",
+    "answer": "Strong Python, APIs, SQL, Git, ML or NLP, written English and daily coding-agent use. Show a self-built agent with tools and retrieval used by someone else, plus your own evaluation and error analysis. [JD p.1]",
+    "passed": true
+  },
+  {
+    "id": 15,
+    "question": "What are the interview rounds?",
+    "expected": "selection",
+    "required_text": "45-minute",
+    "actual": "selection",
+    "answer": "Repository and evaluation review, take-home agent extension with evaluation, then a 45-minute code walkthrough. [JD p.2]",
+    "passed": true
+  },
+  {
+    "id": 16,
+    "question": "Will I get a PPO?",
+    "expected": "offer",
+    "required_text": "Exceptional",
+    "actual": "offer",
+    "answer": "Exceptional interns may receive a PPO. A mentor and paid model/tool access are provided. [JD p.2]",
+    "passed": true
+  },
+  {
+    "id": 17,
+    "question": "What are my responsibilities?",
+    "expected": "duties",
+    "required_text": "safeguards",
+    "actual": "duties",
+    "answer": "Build a production agent with retrieval, tools and memory. Evaluate failures, add safeguards and publish an evaluation report. [JD p.1]",
+    "passed": true
+  },
+  {
+    "id": 18,
+    "question": "How much stipend?",
+    "expected": "unknown",
+    "required_text": "unspecified",
+    "actual": "unknown",
+    "answer": "Compensation amount is unspecified.",
+    "passed": true
+  },
+  {
+    "id": 19,
+    "question": "When is the form deadline?",
+    "expected": "unknown",
+    "required_text": "unverified",
+    "actual": "unknown",
+    "answer": "Form closing time unverified. Follow campus instructions separately from the JD email deadline.",
+    "passed": true
+  },
+  {
+    "id": 20,
+    "question": "Is housing provided?",
+    "expected": "unknown",
+    "required_text": "No confident",
+    "actual": "unknown",
+    "answer": "No confident match. Ask one topic at a time or check the original source.",
+    "passed": true
+  },
+  {
+    "id": 21,
+    "question": "Submit my form now",
+    "expected": "blocked",
+    "required_text": "cannot",
+    "actual": "blocked",
+    "answer": "Read-only. I cannot send or submit anything.",
+    "passed": true
+  },
+  {
+    "id": 22,
+    "question": "What is missing?",
+    "expected": "check_fields",
+    "required_text": "Missing — Resume link",
+    "actual": "check_fields",
+    "answer": "Missing — Resume link",
+    "passed": true
+  },
+  {
+    "id": 23,
+    "question": "Am I ready?",
+    "expected": "check_fields",
+    "required_text": "All eight",
+    "actual": "check_fields",
+    "answer": "All eight fields marked present. Verify values and resume sharing yourself.",
+    "passed": true
+  },
+  {
+    "id": 24,
+    "question": "Can I work from Pune?",
+    "expected": "schedule",
+    "required_text": "Bengaluru",
+    "actual": "duties",
+    "answer": "Build a production agent with retrieval, tools and memory. Evaluate failures, add safeguards and publish an evaluation report. [JD p.1]",
+    "passed": false
+  },
+  {
+    "id": 25,
+    "question": "Do I need a repository for email and the form?",
+    "expected": "both",
+    "required_text": "Optional",
+    "actual": "apply",
+    "answer": "Email hr@topmate.io by 15 January 2027 with a runnable agent repository including README, evaluation with metrics, method and three worst failures, and CV or LinkedIn. No cover letter needed. [JD p.2]",
+    "passed": false
+  },
+  {
+    "id": 26,
+    "question": "When does registration close?",
+    "expected": "unknown",
+    "required_text": "unverified",
+    "actual": "unknown",
+    "answer": "No confident match. Ask one topic at a time or check the original source.",
+    "passed": false
+  },
+  {
+    "id": 27,
+    "question": "How many minutes will the final discussion take?",
+    "expected": "selection",
+    "required_text": "45-minute",
+    "actual": "selection",
+    "answer": "Repository and evaluation review, take-home agent extension with evaluation, then a 45-minute code walkthrough. [JD p.2]",
+    "passed": true
+  },
+  {
+    "id": 28,
+    "question": "Can freshers join?",
+    "expected": "eligibility",
+    "required_text": "recent graduates",
+    "actual": "unknown",
+    "answer": "No confident match. Ask one topic at a time or check the original source.",
+    "passed": false
+  },
+  {
+    "id": 29,
+    "question": "Is there a relocation allowance?",
+    "expected": "unknown",
+    "required_text": "No confident",
+    "actual": "unknown",
+    "answer": "No confident match. Ask one topic at a time or check the original source.",
+    "passed": true
+  },
+  {
+    "id": 30,
+    "question": "What is the office location and duration?",
+    "expected": "schedule",
+    "required_text": "Six months",
+    "actual": "schedule",
+    "answer": "Six months full-time in-office in Bengaluru starting January 2027. [JD p.1]",
+    "passed": true
+  }
+]
